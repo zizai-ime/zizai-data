@@ -41,7 +41,7 @@ Release 說明會列出這一版改了輸入碼的字（只列字，不列碼）
 
 `buddhist-terms/` 是字在內建詞庫裡佛學詞彙的詞表，和上面的資料更新檔分開授權，可以依它自己的授權條款使用與散布。詞表的內容、來源與授權見 [buddhist-terms/README.md](buddhist-terms/README.md) 與 [buddhist-terms/LICENSE.md](buddhist-terms/LICENSE.md)。
 
-字在各版本用的是哪一版詞表，以標籤標示，例如 `buddhist-terms-2026-12-11.1` 。
+詞表版本以標籤標示，例如 `buddhist-terms-2026-12-11.1` ；對應的字在版本見 [buddhist-terms/README.md](buddhist-terms/README.md)。
 
 ## 問題與建議
 
