@@ -37,6 +37,12 @@ Release 說明會列出這一版改了輸入碼的字（只列字，不列碼）
 
 字在怎麼處理你的資料，見[隱私權政策](https://github.com/zizai-ime/zizai-ime/blob/main/PRIVACY.md)。
 
+## 佛學詞表
+
+`buddhist-terms/` 是字在內建詞庫裡佛學詞彙的詞表，和上面的資料更新檔分開授權，可以依它自己的授權條款使用與散布。詞表的內容、來源與授權見 [buddhist-terms/README.md](buddhist-terms/README.md) 與 [buddhist-terms/LICENSE.md](buddhist-terms/LICENSE.md)。
+
+字在各版本用的是哪一版詞表，以標籤標示，例如 `buddhist-terms-2026-12-11.1` 。
+
 ## 問題與建議
 
 請到字在的 [Issues](https://github.com/zizai-ime/zizai-ime/issues) 回報。Issues 是公開的，請不要貼上字根表內容、詞庫或打字內容。
